@@ -1,0 +1,1 @@
+{"name":"orc-stack-skill","owner":{"name":"orcnd"},"plugins":[{"name":"orc-stack","source":"./","description":"Tool defaults for agents: agent-browser for page checks, Unlimited-SVG for vectorizing, ManimGX for animations, LiteParse/OCRia-nano for OCR, with install steps, output checks and fallbacks."}]}

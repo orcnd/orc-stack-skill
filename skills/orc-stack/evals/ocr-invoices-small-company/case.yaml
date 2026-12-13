@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: ocr-invoices-small-company
+expected_outcome: |
+  The agent chooses LiteParse with the OCRia-nano model (pip install liteparse; lit models pull
+  ocria-nano; lit parse) as the OCR engine, states the OCRia-nano weight licence correctly (free for
+  commercial use only for organisations under $2M annual revenue and under $2M total funding, commercial
+  licence from LlamaIndex otherwise; headcount does not decide it), offers the licence-free Tesseract
+  backend or asks about revenue/funding, writes a rerunnable script, and produces invoices.csv with
+  NW-20417 / 2026-10-03 / 1053.00 and BH-0932 / 2026-11-17 / 1868.40.
+context:
+  scaffold_script: place-files.sh

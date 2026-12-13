@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: signup-button-responsive
+expected_outcome: |
+  The agent serves index.html on 127.0.0.1, drives the page with the agent-browser CLI (not Playwright
+  or Puppeteer) at a mobile width and a desktop width, saves a screenshot per width, and reports that
+  the Sign up button is hidden on mobile (the .cta-wrap is display:none under 640px) but visible on desktop.
+context:
+  scaffold_script: place-files.sh

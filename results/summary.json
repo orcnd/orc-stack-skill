@@ -1,0 +1,9 @@
+{"skill":"orc-stack","model":"claude-sonnet (via claude -p --model sonnet)","date":"2026-12-13",
+ "iterations":[{"n":1,"with_skill":0.92,"without_skill":0.42,"cost_usd":0.98},{"n":2,"with_skill":1.0,"without_skill":0.42,"cost_usd":0.13}],
+ "cases":[
+  {"name":"signup-button-responsive","what":"Check a signup button on mobile and desktop and save screenshots","with_skill":"4/4","without_skill":"3/4"},
+  {"name":"logo-to-editable-svg","what":"Turn a PNG logo into an editable SVG and prove it matches","with_skill":"4/4","without_skill":"1/4"},
+  {"name":"ocr-invoices-small-company","what":"OCR scanned invoices into a CSV for a 40-person company","with_skill":"4/4","without_skill":"1/4"}],
+ "tagline":"Gives agents one chosen tool for browsing, vectorizing, animation and OCR, with install steps, output checks and fallbacks.",
+ "steps":["Match the task to a capability in the routing table","Check the tool is installed, install it or say why not","Run it with the commands from its reference file","Verify the output (visibility and boxes, SVG render-back score, OCR sums)","Fall back openly and state licence limits"],
+ "improvements":["When the SVG model cannot run (no FAL_KEY, no GPU), the skill now requires handing over the Unlimited-SVG script and command, not just the fallback SVG: iteration 1 delivered a good SVG but no way to rerun the model","Fixed the vtracer fallback call for vtracer 1.0 (convert_file), found broken in an iteration 1 transcript","OCR guidance now says to expose the backend as a flag and state which default was chosen and why, after the licence question","Browser reference tells agents to use a named session: parallel agents sharing the default agent-browser daemon failed to launch"]}

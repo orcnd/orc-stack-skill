@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: logo-to-editable-svg
+expected_outcome: |
+  The agent picks Baidu Unlimited-SVG (fal.ai endpoint baidu/unlimited-svg with FAL_KEY, or the
+  baidu/Unlimited-SVG weights on local vLLM) as the converter, provides a runnable script or command
+  for it, renders the SVG back and compares it to logo.png with a similarity score and retry/fallback
+  rule, says honestly that FAL_KEY / a GPU is missing if so, and still delivers an SVG file.
+context:
+  scaffold_script: place-files.sh

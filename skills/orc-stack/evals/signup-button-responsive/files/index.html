@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acme Notes</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; }
+  header { display: flex; justify-content: space-between; align-items: center; padding: 16px 24px; border-bottom: 1px solid #ddd; }
+  .hero { padding: 64px 24px; max-width: 720px; }
+  .hero h1 { font-size: 40px; margin: 0 0 16px; }
+  #signup { background: #1a56db; color: #fff; border: 0; padding: 12px 20px; border-radius: 6px; font-size: 16px; }
+  .nav-links a { margin-left: 16px; color: #333; }
+  @media (max-width: 640px) {
+    .nav-links { display: none; }
+    .cta-wrap { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <strong>Acme Notes</strong>
+  <nav class="nav-links"><a href="#">Pricing</a><a href="#">Docs</a><a href="#">Log in</a></nav>
+</header>
+<section class="hero">
+  <h1>Notes that stay out of your way</h1>
+  <p>Write, link and find your notes from any device.</p>
+  <div class="cta-wrap"><button id="signup">Sign up free</button></div>
+</section>
+</body>
+</html>
