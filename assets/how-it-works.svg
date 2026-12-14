@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="How a job runs: match, check install, run, verify, deliver; sidings for a tool that cannot install and for output that fails the check">
+  <style>
+    .t{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  </style>
+  <rect width="1280" height="420" rx="24" fill="#18282a"/>
+  <text x="48" y="56" class="t" font-size="24" font-weight="700" fill="#f0e9d6">One job, one run down the line</text>
+  <text x="48" y="84" class="t" font-size="16" fill="#93a39f">The main line is the default tool. The two sidings are where it can fail, and both are announced.</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M80 180 H1200" stroke="#2f4547" stroke-width="16" stroke-dasharray="3 9"/>
+    <path d="M80 180 H1200" stroke="#f0a530" stroke-width="5"/>
+    <path d="M370 180 L420 290 H600" stroke="#56706c" stroke-width="4" stroke-dasharray="9 6"/>
+    <path d="M830 180 L880 290 H1060" stroke="#56706c" stroke-width="4" stroke-dasharray="9 6"/>
+  </g>
+  <g class="t">
+    <g transform="translate(110 180)">
+      <circle r="20" fill="#f0e9d6"/><text y="6" text-anchor="middle" font-size="17" font-weight="700" fill="#18282a">1</text>
+      <text y="-36" text-anchor="middle" font-size="18" font-weight="700" fill="#f0e9d6">Match</text>
+      <text y="50" text-anchor="middle" font-size="14" fill="#93a39f">task to a row</text>
+      <text y="70" text-anchor="middle" font-size="14" fill="#93a39f">in the table</text>
+    </g>
+    <g transform="translate(340 180)">
+      <circle r="20" fill="#f0e9d6"/><text y="6" text-anchor="middle" font-size="17" font-weight="700" fill="#18282a">2</text>
+      <text y="-36" text-anchor="middle" font-size="18" font-weight="700" fill="#f0e9d6">Installed?</text>
+      <text y="50" text-anchor="end" x="-10" font-size="14" fill="#93a39f">install it from</text>
+      <text y="70" text-anchor="end" x="-10" font-size="14" fill="#93a39f">the reference file</text>
+    </g>
+    <g transform="translate(570 180)">
+      <circle r="20" fill="#f0e9d6"/><text y="6" text-anchor="middle" font-size="17" font-weight="700" fill="#18282a">3</text>
+      <text y="-36" text-anchor="middle" font-size="18" font-weight="700" fill="#f0e9d6">Run</text>
+      <text y="50" text-anchor="middle" font-size="14" fill="#93a39f">the tested</text>
+      <text y="70" text-anchor="middle" font-size="14" fill="#93a39f">commands</text>
+    </g>
+    <g transform="translate(800 180)">
+      <circle r="20" fill="#f0e9d6"/><text y="6" text-anchor="middle" font-size="17" font-weight="700" fill="#18282a">4</text>
+      <text y="-36" text-anchor="middle" font-size="18" font-weight="700" fill="#f0e9d6">Verify</text>
+      <text y="50" text-anchor="end" x="-10" font-size="14" fill="#93a39f">boxes, render-back</text>
+      <text y="70" text-anchor="end" x="-10" font-size="14" fill="#93a39f">score, OCR sums</text>
+    </g>
+    <g transform="translate(1110 180)">
+      <rect x="-70" y="-22" width="140" height="44" rx="10" fill="#f0a530"/>
+      <text y="6" text-anchor="middle" font-size="17" font-weight="700" fill="#18282a">Deliver</text>
+      <text y="50" text-anchor="middle" font-size="14" fill="#93a39f">with the check result</text>
+      <text y="70" text-anchor="middle" font-size="14" fill="#93a39f">and licence limits</text>
+    </g>
+    <rect x="610" y="270" width="200" height="66" rx="10" fill="#203638" stroke="#56706c"/>
+    <text x="710" y="294" text-anchor="middle" font-size="14" font-weight="700" fill="#f0e9d6">Cannot install</text>
+    <text x="710" y="314" text-anchor="middle" font-size="13" fill="#93a39f">say why, hand over the</text>
+    <text x="710" y="330" text-anchor="middle" font-size="13" fill="#93a39f">script, use the fallback</text>
+    <rect x="1070" y="270" width="170" height="66" rx="10" fill="#203638" stroke="#56706c"/>
+    <text x="1155" y="294" text-anchor="middle" font-size="14" font-weight="700" fill="#f0e9d6">Check fails</text>
+    <text x="1155" y="314" text-anchor="middle" font-size="13" fill="#93a39f">retry or fall back,</text>
+    <text x="1155" y="330" text-anchor="middle" font-size="13" fill="#93a39f">and say why</text>
+  </g>
+  <text x="48" y="388" class="t" font-size="14" fill="#93a39f">Never pretend a tool ran. A fallback is fine. Switching without saying so is not.</text>
+</svg>

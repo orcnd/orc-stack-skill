@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="orc-stack logo: a track switch with a signal lamp">
+  <rect width="128" height="128" rx="28" fill="#18282a"/>
+  <path d="M54 90 H108" fill="none" stroke="#56706c" stroke-width="10" stroke-linecap="round"/>
+  <path d="M20 90 H54 L80 58 H108" fill="none" stroke="#f0a530" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 90 H54" fill="none" stroke="#f0e9d6" stroke-width="10" stroke-linecap="round"/>
+  <path d="M34 62 V40" stroke="#f0e9d6" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="34" cy="32" r="12" fill="#f0a530" stroke="#f0e9d6" stroke-width="5"/>
+</svg>

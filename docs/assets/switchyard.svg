@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="594" viewBox="0 0 1280 594" role="img" aria-label="The switchyard: seven kinds of job, each with a default tool and a fallback">
+<style>.t{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect width="1280" height="594" rx="24" fill="#18282a"/>
+<text x="48" y="56" class="t" font-size="24" font-weight="700" fill="#f0e9d6">The switchyard</text>
+<text x="48" y="84" class="t" font-size="16" fill="#93a39f">Every job has one default track. If the default cannot run, the job moves to the siding, and the agent says why.</text>
+<g class="t" font-size="13" font-weight="700" letter-spacing="2" fill="#93a39f"><text x="150" y="118">JOB</text><text x="470" y="118">DEFAULT TOOL</text><text x="880" y="118">FALLBACK SIDING</text></g>
+<path d="M80 124 V494" stroke="#56706c" stroke-width="5" stroke-linecap="round"/>
+<path d="M80 122 L110 152 H800" fill="none" stroke="#f0a530" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M800 152 H870" fill="none" stroke="#56706c" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="140" y="136" width="300" height="32" fill="#18282a"/><text x="150" y="158" class="t" font-size="17" fill="#f0e9d6">Browser, screenshots</text>
+<rect x="460" y="135" width="300" height="34" rx="9" fill="#f0a530"/><text x="610" y="157" text-anchor="middle" class="m" font-size="15" font-weight="700" fill="#18282a">agent-browser</text>
+<rect x="870" y="135" width="290" height="34" rx="9" fill="#203638" stroke="#56706c"/><text x="1015" y="157" text-anchor="middle" class="m" font-size="15" fill="#93a39f">npx agent-browser</text>
+<path d="M80 184 L110 214 H800" fill="none" stroke="#f0a530" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M800 214 H870" fill="none" stroke="#56706c" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="140" y="198" width="300" height="32" fill="#18282a"/><text x="150" y="220" class="t" font-size="17" fill="#f0e9d6">Raster to SVG</text>
+<rect x="460" y="197" width="300" height="34" rx="9" fill="#f0a530"/><text x="610" y="219" text-anchor="middle" class="m" font-size="15" font-weight="700" fill="#18282a">Unlimited-SVG</text>
+<rect x="870" y="197" width="290" height="34" rx="9" fill="#203638" stroke="#56706c"/><text x="1015" y="219" text-anchor="middle" class="m" font-size="15" fill="#93a39f">vtracer / potrace</text>
+<path d="M80 246 L110 276 H800" fill="none" stroke="#f0a530" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M800 276 H870" fill="none" stroke="#56706c" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="140" y="260" width="300" height="32" fill="#18282a"/><text x="150" y="282" class="t" font-size="17" fill="#f0e9d6">Maths animation</text>
+<rect x="460" y="259" width="300" height="34" rx="9" fill="#f0a530"/><text x="610" y="281" text-anchor="middle" class="m" font-size="15" font-weight="700" fill="#18282a">ManimGX</text>
+<rect x="870" y="259" width="290" height="34" rx="9" fill="#203638" stroke="#56706c"/><text x="1015" y="281" text-anchor="middle" class="m" font-size="15" fill="#93a39f">Manim Community</text>
+<path d="M80 308 L110 338 H800" fill="none" stroke="#f0a530" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M800 338 H870" fill="none" stroke="#56706c" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="140" y="322" width="300" height="32" fill="#18282a"/><text x="150" y="344" class="t" font-size="17" fill="#f0e9d6">OCR</text>
+<rect x="460" y="321" width="300" height="34" rx="9" fill="#f0a530"/><text x="610" y="343" text-anchor="middle" class="m" font-size="15" font-weight="700" fill="#18282a">LiteParse + OCRia-nano</text>
+<rect x="870" y="321" width="290" height="34" rx="9" fill="#203638" stroke="#56706c"/><text x="1015" y="343" text-anchor="middle" class="m" font-size="15" fill="#93a39f">Tesseract, Claude vision</text>
+<path d="M80 370 L110 400 H800" fill="none" stroke="#f0a530" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M800 400 H870" fill="none" stroke="#56706c" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="140" y="384" width="300" height="32" fill="#18282a"/><text x="150" y="406" class="t" font-size="17" fill="#f0e9d6">UI design review</text>
+<rect x="460" y="383" width="300" height="34" rx="9" fill="#f0a530"/><text x="610" y="405" text-anchor="middle" class="m" font-size="15" font-weight="700" fill="#18282a">unslop + jakubkrehel/skills</text>
+<rect x="870" y="383" width="290" height="34" rx="9" fill="#203638" stroke="#56706c"/><text x="1015" y="405" text-anchor="middle" class="m" font-size="15" fill="#93a39f">heuristic review</text>
+<path d="M80 432 L110 462 H800" fill="none" stroke="#f0a530" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M800 462 H870" fill="none" stroke="#56706c" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="140" y="446" width="300" height="32" fill="#18282a"/><text x="150" y="468" class="t" font-size="17" fill="#f0e9d6">Sketch-to-render video</text>
+<rect x="460" y="445" width="300" height="34" rx="9" fill="#f0a530"/><text x="610" y="467" text-anchor="middle" class="m" font-size="15" font-weight="700" fill="#18282a">sketch-to-3d</text>
+<rect x="870" y="445" width="290" height="34" rx="9" fill="#203638" stroke="#56706c"/><text x="1015" y="467" text-anchor="middle" class="m" font-size="15" fill="#93a39f">none</text>
+<path d="M80 494 L110 524 H800" fill="none" stroke="#f0a530" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M800 524 H870" fill="none" stroke="#56706c" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="140" y="508" width="300" height="32" fill="#18282a"/><text x="150" y="530" class="t" font-size="17" fill="#f0e9d6">System design</text>
+<rect x="460" y="507" width="300" height="34" rx="9" fill="#f0a530"/><text x="610" y="529" text-anchor="middle" class="m" font-size="15" font-weight="700" fill="#18282a">system-design-primer</text>
+<rect x="870" y="507" width="290" height="34" rx="9" fill="#203638" stroke="#56706c"/><text x="1015" y="529" text-anchor="middle" class="m" font-size="15" fill="#93a39f">general knowledge</text>
+<circle cx="80" cy="124" r="8" fill="#18282a" stroke="#f0e9d6" stroke-width="3"/>
+</svg>

@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>orc-stack · Claude skill</title><meta name="description" content="Gives agents one chosen tool for browsing, vectorizing, animation and OCR, with install steps, output checks and fallbacks.">
+<title>orc-stack · Claude skill</title><link rel="icon" type="image/svg+xml" href="assets/logo.svg"><meta name="description" content="Gives agents one chosen tool for browsing, vectorizing, animation and OCR, with install steps, output checks and fallbacks.">
 <style>
-:root{--bg:#f6f4ef;--ink:#1d1f1c;--muted:#5d625a;--line:#e2ded4;--acc:#1f6b4f;--soft:#e3efe8;--surf:#fffdf9;--grey:#beb9b0}
+:root{--bg:#f6f4ef;--ink:#1d1f1c;--muted:#5d625a;--line:#e2ded4;--acc:#b06f0c;--soft:#f3e6cf;--surf:#fffdf9;--grey:#beb9b0}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Avenir Next",system-ui,sans-serif}
 .wrap{max-width:1040px;margin:0 auto;padding:0 28px}
 section{min-height:100vh;display:flex;align-items:center;border-bottom:1px solid var(--line);padding:72px 0}
@@ -11,7 +11,7 @@ section>.wrap{width:100%}
 h1{font:500 clamp(40px,6vw,76px)/1.02 ui-monospace,Menlo,monospace;letter-spacing:-.02em;margin:0 0 22px}
 h2{font:500 clamp(28px,3.6vw,44px)/1.1 Georgia,serif;margin:0 0 28px}
 .lede{font:400 clamp(21px,2.4vw,28px)/1.35 Georgia,serif;max-width:30ch;margin:0 0 30px}
-.gif{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+.fig{width:100%;border-radius:14px;display:block;margin:0 0 22px}
 .btn{display:inline-block;padding:12px 18px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;transition:transform .15s,background .15s}
 .btn:hover{background:var(--acc);transform:translateY(-1px)}
 ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
@@ -35,12 +35,12 @@ ul.imp{padding-left:20px}ul.imp li{margin-bottom:8px}
 <section><div class="wrap">
 <p class="eyebrow">Claude skill · orcnd · MIT</p><h1>orc-stack</h1><p class="lede">Gives agents one chosen tool for browsing, vectorizing, animation and OCR, with install steps, output checks and fallbacks.</p>
 <p><a class="btn" href="https://github.com/orcnd/orc-stack-skill">View on GitHub</a></p>
-<img class="gif reveal" src="demo.gif" alt="Animated overview of orc-stack: how it works, test results, install commands">
+<img class="fig reveal" src="assets/header.svg" alt="orc-stack: each kind of job is switched onto the track of one chosen tool">
 </div></section>
-<section><div class="wrap reveal"><h2>How it works</h2><ol class="steps"><li>Match the task to a capability in the routing table</li><li>Check the tool is installed, install it or say why not</li><li>Run it with the commands from its reference file</li><li>Verify the output (visibility and boxes, SVG render-back score, OCR sums)</li><li>Fall back openly and state licence limits</li></ol></div></section>
+<section><div class="wrap reveal"><h2>The switchyard</h2><img class="fig" src="assets/switchyard.svg" alt="Seven jobs, each with a default tool and a fallback"></div></section>
+<section><div class="wrap reveal"><h2>How it works</h2><img class="fig" src="assets/how-it-works.svg" alt="Match, check install, run, verify, deliver; sidings for a failed install or a failed check"><ol class="steps"><li>Match the task to a capability in the routing table</li><li>Check the tool is installed, install it or say why not</li><li>Run it with the commands from its reference file</li><li>Verify the output (visibility and boxes, SVG render-back score, OCR sums)</li><li>Fall back openly and state licence limits</li></ol></div></section>
 <section><div class="wrap reveal"><h2>Test results with Sonnet</h2>
-<div class="legend"><span><i style="background:var(--grey)"></i>without the skill</span><span><i style="background:var(--acc)"></i>with the skill</span></div>
-<div class="bars" id="bars"><div class="grp"><div class="bar o" data-h="42%"><span>42%</span></div><div class="bar w" data-h="92%"><span>92%</span></div></div><div class="grp"><div class="bar o" data-h="42%"><span>42%</span></div><div class="bar w" data-h="100%"><span>100%</span></div></div></div><div class="lbl"><div>iteration 1</div><div>iteration 2</div></div>
+<img class="fig" src="assets/results.svg" alt="Test results per case, with and without the skill">
 <p style="color:var(--muted);font-size:14px;margin-top:22px">Each case runs the same prompt with and without the skill through <code>claude -p --model sonnet</code>; a separate Sonnet run grades every assertion against the files and transcript. Sonnet cost for all test runs: $1.11.</p>
 </div></section>
 <section><div class="wrap reveal"><h2>Test cases</h2>
